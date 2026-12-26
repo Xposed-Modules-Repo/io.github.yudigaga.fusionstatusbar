@@ -2,20 +2,24 @@
 
 FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标、双排状态栏、时钟天气与设备遥测、控制中心布局和外观编辑，以及桌面应用隐藏与手势。
 
-[下载 0.5.39 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/253-0.5.39) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.39) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
+[下载 0.5.40 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/254-0.5.40) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.40) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
 
-## 当前版本：0.5.39
+## 当前版本：0.5.40
 
-版本号 `0.5.39`，构建号 `253`。相对已发布的 `0.5.38`，主要更新：
+版本号 `0.5.40`，构建号 `254`。相对已发布的 `0.5.39`，主要更新：
 
-- 新增“杂项 → 手势导航 → 隐藏小白条”，默认关闭。开启后隐藏全面屏手势提示条；在主显示屏的手势导航模式下，键盘未显示且未强制显示按钮时移除应用底部的导航占位，保留手势触控区域。
-- 开关随配置保存和备份，旧配置缺少该字段时保持关闭。
+- 状态栏监测新增稳定数字宽度、智能避让、按充电或阈值显示及动态刷新；状态栏布局新增通知折叠计数与自动增强对比度。
+- 状态栏空白处可选双击锁屏、长按执行动作、水平滑动调节亮度。
+- 控制中心支持独立横屏布局、拖动吸附、自动折叠音乐卡片，以及随壁纸明暗变化的自适应玻璃；手动材质保持原选择。
+- 新增自定义快捷磁贴，原生磁贴和组合成员可分别绑定单击、双击与长按动作，支持应用、桌面快捷方式、Intent、SEVO 链接及预设系统操作。
+- 状态栏和控制中心可分别按应用、方向与时段切换场景；控制中心使用所选预设，场景规则与未推送草稿分开保存。
+- 减少重复布局写入和宿主资源查询，调整后台配置同步与缓存更新，保留保存、同步和实际挂载的独立状态反馈。
 
-本版沿用已有五个 LSPosed 作用域。
+新增自动策略与手势默认关闭，沿用已有五个 LSPosed 作用域。升级前可导出配置备份；控制中心编辑后仍需推送到手机。
 
-正式包的构建、签名和自动化验证结果见本版发布说明。本版没有设备、真实 LSPosed 回调或目标 ROM 验收，不能将本地验证视为实机效果确认。
+正式包使用原证书签名并启用 R8，构建与验证记录见主仓发布页。未进行真机安装、LSPosed 注入、目标 ROM 或运行性能验收。
 
-[0.5.39 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.39)
+[0.5.40 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.40) · [功能与实施记录](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/optimization-implementation-20261226.md) · [集中测试清单](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/status-control-0.5.40-checklist.md)
 
 ## 功能
 
@@ -56,7 +60,7 @@ FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标
 
 ## 文档与反馈
 
-- [0.5.38 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
+- [0.5.39 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
 - [主仓文档导航](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/README.md)：功能说明、构建方法和开发记录。
 - [问题反馈](https://github.com/yudigaga/FusionStatusBar/issues)：请提供模块版本、ROM、宿主版本、作用域、复现步骤及脱敏日志。
 
