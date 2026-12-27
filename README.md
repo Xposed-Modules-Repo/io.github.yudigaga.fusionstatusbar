@@ -2,24 +2,23 @@
 
 FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标、双排状态栏、时钟天气与设备遥测、控制中心布局和外观编辑，以及桌面应用隐藏与手势。
 
-[下载 0.5.40 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/254-0.5.40) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.40) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
+[下载 0.5.46 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/260-0.5.46) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.46) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
 
-## 当前版本：0.5.40
+## 当前版本：0.5.46
 
-版本号 `0.5.40`，构建号 `254`。相对已发布的 `0.5.39`，主要更新：
+版本号 `0.5.46`，构建号 `260`。相对已发布的 `0.5.40`，主要更新：
 
-- 状态栏监测新增稳定数字宽度、智能避让、按充电或阈值显示及动态刷新；状态栏布局新增通知折叠计数与自动增强对比度。
-- 状态栏空白处可选双击锁屏、长按执行动作、水平滑动调节亮度。
-- 控制中心支持独立横屏布局、拖动吸附、自动折叠音乐卡片，以及随壁纸明暗变化的自适应玻璃；手动材质保持原选择。
-- 新增自定义快捷磁贴，原生磁贴和组合成员可分别绑定单击、双击与长按动作，支持应用、桌面快捷方式、Intent、SEVO 链接及预设系统操作。
-- 状态栏和控制中心可分别按应用、方向与时段切换场景；控制中心使用所选预设，场景规则与未推送草稿分开保存。
-- 减少重复布局写入和宿主资源查询，调整后台配置同步与缓存更新，保留保存、同步和实际挂载的独立状态反馈。
+- 控制中心的柔光玻璃、高光玻璃和自适应玻璃分别保存 `0～200%` 折射强度，默认 `100%`；设为 `0%` 仅关闭折射。
+- 新增默认关闭的“展开时采样背景”：每次展开低分辨率采样一次下层非受保护画面，仅在内存中模糊处理，收起或锁屏等状态变化时清除。采样开关不随导出备份或预设转移，场景沿用本机选择。
+- 补齐常见磁贴在添加列表和画布中的预览图标，为缺少有效标签的磁贴提供本地化名称，保留应用自定义名称和宿主图标。
+- 调整画布缩放、磁贴形状和玻璃随移动及动画更新的绘制；自适应玻璃随壁纸明暗刷新系统菜单，处理音量轨道玻璃重复叠加。
+- 玻璃折射与高光渲染警告遵循既有“模块日志”开关。
 
-新增自动策略与手势默认关闭，沿用已有五个 LSPosed 作用域。升级前可导出配置备份；控制中心编辑后仍需推送到手机。
+本版沿用已有五个 LSPosed 作用域。控制中心外观编辑后仍需推送到手机。
 
-正式包使用原证书签名并启用 R8，构建与验证记录见主仓发布页。未进行真机安装、LSPosed 注入、目标 ROM 或运行性能验收。
+构建、签名和自动化验证范围见主仓发布页。未进行真机安装、LSPosed 注入、目标 ROM 或运行性能验收。
 
-[0.5.40 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.40) · [功能与实施记录](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/optimization-implementation-20261226.md) · [集中测试清单](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/status-control-0.5.40-checklist.md)
+[0.5.46 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.46)
 
 ## 功能
 
@@ -39,7 +38,7 @@ FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标
 - 作用域为 `system`、`com.android.systemui`、`miui.systemui.plugin`、`com.miui.home` 和 `com.miui.securitycenter`。
 - 侧边栏动作需要先开启系统侧边栏；“重启系统桌面”需要 root 授权。
 - 手机管家扩展默认关闭，具体功能依赖对应宿主版本、原生服务或硬件；详见[功能边界](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/2026-11-09_security-center-13.8-report.md)。
-- 高光玻璃兼容表面不表示真实背景折射或原生 MiGlass；视觉和稳定性仍需在目标 ROM 上验收。
+- 玻璃折射使用模块绘制，依赖硬件加速和宿主接口；可选背景采样受系统策略限制，视觉和稳定性仍需在目标 ROM 上验收。
 
 ## 安装与启用
 
@@ -60,7 +59,7 @@ FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标
 
 ## 文档与反馈
 
-- [0.5.39 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
+- [0.5.40 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
 - [主仓文档导航](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/README.md)：功能说明、构建方法和开发记录。
 - [问题反馈](https://github.com/yudigaga/FusionStatusBar/issues)：请提供模块版本、ROM、宿主版本、作用域、复现步骤及脱敏日志。
 

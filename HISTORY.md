@@ -4,6 +4,23 @@
 
 [返回项目首页](README.md)
 
+## 0.5.40 更新（历史）
+
+版本号 `0.5.40`，构建号 `254`。相对已发布的 `0.5.39`，主要更新：
+
+- 状态栏监测新增稳定数字宽度、智能避让、按充电或阈值显示及动态刷新；状态栏布局新增通知折叠计数与自动增强对比度。
+- 状态栏空白处可选双击锁屏、长按执行动作、水平滑动调节亮度。
+- 控制中心支持独立横屏布局、拖动吸附、自动折叠音乐卡片，以及随壁纸明暗变化的自适应玻璃；手动材质保持原选择。
+- 新增自定义快捷磁贴，原生磁贴和组合成员可分别绑定单击、双击与长按动作，支持应用、桌面快捷方式、Intent、SEVO 链接及预设系统操作。
+- 状态栏和控制中心可分别按应用、方向与时段切换场景；控制中心使用所选预设，场景规则与未推送草稿分开保存。
+- 减少重复布局写入和宿主资源查询，调整后台配置同步与缓存更新，保留保存、同步和实际挂载的独立状态反馈。
+
+新增自动策略与手势默认关闭，沿用已有五个 LSPosed 作用域。升级前可导出配置备份；控制中心编辑后仍需推送到手机。
+
+正式包使用原证书签名并启用 R8，构建与验证记录见主仓发布页。未进行真机安装、LSPosed 注入、目标 ROM 或运行性能验收。
+
+[下载 0.5.40 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/254-0.5.40) · [0.5.40 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.40) · [功能与实施记录](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/optimization-implementation-20261226.md) · [集中测试清单](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/status-control-0.5.40-checklist.md)
+
 ## 0.5.39 更新（历史）
 
 版本号 `0.5.39`，构建号 `253`。相对已发布的 `0.5.38`，主要更新：
