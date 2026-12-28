@@ -2,23 +2,21 @@
 
 FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标、双排状态栏、时钟天气与设备遥测、控制中心布局和外观编辑，以及桌面应用隐藏与手势。
 
-[下载 0.5.46 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/260-0.5.46) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.46) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
+[下载 0.5.47 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/261-0.5.47) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.47) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
 
-## 当前版本：0.5.46
+## 当前版本：0.5.47
 
-版本号 `0.5.46`，构建号 `260`。相对已发布的 `0.5.40`，主要更新：
+版本号 `0.5.47`，构建号 `261`。相对已发布的 `0.5.46`，主要更新：
 
-- 控制中心的柔光玻璃、高光玻璃和自适应玻璃分别保存 `0～200%` 折射强度，默认 `100%`；设为 `0%` 仅关闭折射。
-- 新增默认关闭的“展开时采样背景”：每次展开低分辨率采样一次下层非受保护画面，仅在内存中模糊处理，收起或锁屏等状态变化时清除。采样开关不随导出备份或预设转移，场景沿用本机选择。
-- 补齐常见磁贴在添加列表和画布中的预览图标，为缺少有效标签的磁贴提供本地化名称，保留应用自定义名称和宿主图标。
-- 调整画布缩放、磁贴形状和玻璃随移动及动画更新的绘制；自适应玻璃随壁纸明暗刷新系统菜单，处理音量轨道玻璃重复叠加。
-- 玻璃折射与高光渲染警告遵循既有“模块日志”开关。
+- 新增“杂项 → 截屏 → 去除截图、录屏和投屏限制”，默认关闭，供本人已获授权的本机内容使用。开启后可在截图、录屏和投屏时显示应用标记为安全的窗口；原生敏感内容与设备策略检查继续执行，该选项与截屏剪贴板设置独立。
+- “桌面 → 指纹快捷启动”的“解锁后按住时长”支持滑块及数字输入，范围 `400～1000` 毫秒，默认 `500` 毫秒；旧配置低于 `400` 毫秒时按 `500` 毫秒读取。
+- 更新指纹快捷面板与模块预览的外观，加入光环、图标和标题的显现动画。“展开动画时长”为 `0～600` 毫秒，默认 `260` 毫秒，`0` 表示直接完成展开。
 
-本版沿用已有五个 LSPosed 作用域。控制中心外观编辑后仍需推送到手机。
+本版沿用已有五个 LSPosed 作用域。新截图选项需勾选 System（system / system_server）并整机重启后使用。指纹快捷启动需先在系统设置中开启并配置可用项，效果依赖兼容的原生面板。
 
 构建、签名和自动化验证范围见主仓发布页。未进行真机安装、LSPosed 注入、目标 ROM 或运行性能验收。
 
-[0.5.46 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.46)
+[0.5.47 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.47)
 
 ## 功能
 
@@ -59,7 +57,7 @@ FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标
 
 ## 文档与反馈
 
-- [0.5.40 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
+- [0.5.46 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
 - [主仓文档导航](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/README.md)：功能说明、构建方法和开发记录。
 - [问题反馈](https://github.com/yudigaga/FusionStatusBar/issues)：请提供模块版本、ROM、宿主版本、作用域、复现步骤及脱敏日志。
 
