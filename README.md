@@ -2,21 +2,21 @@
 
 FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标、双排状态栏、时钟天气与设备遥测、控制中心布局和外观编辑，以及桌面应用隐藏与手势。
 
-[下载 0.5.47 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/261-0.5.47) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.47) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
+[下载 0.5.55 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/269-0.5.55) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.55) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
 
-## 当前版本：0.5.47
+## 当前版本 0.5.55
 
-版本号 `0.5.47`，构建号 `261`。相对已发布的 `0.5.46`，主要更新：
+版本号 `0.5.55`，构建号 `269`。本版汇总自 `0.5.47` 以来的控制中心更新。
 
-- 新增“杂项 → 截屏 → 去除截图、录屏和投屏限制”，默认关闭，供本人已获授权的本机内容使用。开启后可在截图、录屏和投屏时显示应用标记为安全的窗口；原生敏感内容与设备策略检查继续执行，该选项与截屏剪贴板设置独立。
-- “桌面 → 指纹快捷启动”的“解锁后按住时长”支持滑块及数字输入，范围 `400～1000` 毫秒，默认 `500` 毫秒；旧配置低于 `400` 毫秒时按 `500` 毫秒读取。
-- 更新指纹快捷面板与模块预览的外观，加入光环、图标和标题的显现动画。“展开动画时长”为 `0～600` 毫秒，默认 `260` 毫秒，`0` 表示直接完成展开。
+- 音乐卡片折叠后自动补位，支持单独调整未播放布局。三格长卡可临时缩至两格，播放时恢复。
+- 组合卡片支持预设形状、自由拼接和逐角圆角编辑。缺角里可以放独立磁贴。
+- 可隐藏系统控制中心底部的“编辑”按钮，默认关闭。修复壁纸画布与设置页之间切换后的属性弹窗问题。
 
-本版沿用已有五个 LSPosed 作用域。新截图选项需勾选 System（system / system_server）并整机重启后使用。指纹快捷启动需先在系统设置中开启并配置可用项，效果依赖兼容的原生面板。
+沿用原签名和原有五个 LSPosed 作用域。覆盖安装后重启 SystemUI，编辑完布局后点「推送修改」。建议在降级前导出配置备份，旧版可能无法识别异形卡片和逐角设置。
 
-构建、签名和自动化验证范围见主仓发布页。未进行真机安装、LSPosed 注入、目标 ROM 或运行性能验收。
+实际显示与系统界面组件版本有关。未在 HyperOS 真机上验证本版的 LSPosed 注入和交互效果。
 
-[0.5.47 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.47)
+[0.5.55 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.55)
 
 ## 功能
 
@@ -57,7 +57,7 @@ FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标
 
 ## 文档与反馈
 
-- [0.5.46 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
+- [0.5.47 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
 - [主仓文档导航](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/README.md)：功能说明、构建方法和开发记录。
 - [问题反馈](https://github.com/yudigaga/FusionStatusBar/issues)：请提供模块版本、ROM、宿主版本、作用域、复现步骤及脱敏日志。
 
