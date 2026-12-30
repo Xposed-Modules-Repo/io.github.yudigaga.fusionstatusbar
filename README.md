@@ -2,21 +2,21 @@
 
 FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标、双排状态栏、时钟天气与设备遥测、控制中心布局和外观编辑，以及桌面应用隐藏与手势。
 
-[下载 0.5.55 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/269-0.5.55) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.55) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
+[下载 0.5.57 正式 APK](https://github.com/Xposed-Modules-Repo/io.github.yudigaga.fusionstatusbar/releases/tag/271-0.5.57) · [主仓发布页](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.57) · [源码与反馈](https://github.com/yudigaga/FusionStatusBar) · [历史更新](HISTORY.md)
 
-## 当前版本 0.5.55
+## 当前版本 0.5.57
 
-版本号 `0.5.55`，构建号 `269`。本版汇总自 `0.5.47` 以来的控制中心更新。
+版本号 `0.5.57`，构建号 `271`。本版汇总自 `0.5.55` 以来的更新。
 
-- 音乐卡片折叠后自动补位，支持单独调整未播放布局。三格长卡可临时缩至两格，播放时恢复。
-- 组合卡片支持预设形状、自由拼接和逐角圆角编辑。缺角里可以放独立磁贴。
-- 可隐藏系统控制中心底部的“编辑”按钮，默认关闭。修复壁纸画布与设置页之间切换后的属性弹窗问题。
+- 组合卡片支持添加 5G，切换后会再次读取系统开关状态。磁贴显示系统 5G 开关状态，实际网络依赖设备、运营商和覆盖情况。修复首次打开成员列表时部分应用磁贴缺失的问题。
+- 统一控制中心、通知、音乐卡片和音量浮窗的高光效果，改善异形卡片的内凹边缘和夜间底色。
+- 提高浅色画布中图标与文字的可读性。当前配置经系统界面确认应用后显示“已应用”，原生模糊验证信息保留在诊断记录中，失败和等待状态仍会提示。
 
-沿用原签名和原有五个 LSPosed 作用域。覆盖安装后重启 SystemUI，编辑完布局后点「推送修改」。建议在降级前导出配置备份，旧版可能无法识别异形卡片和逐角设置。
+沿用原正式签名和五个 LSPosed 作用域。覆盖安装后重启 SystemUI，编辑布局后点「推送修改」。若准备降级，建议先导出配置备份。
 
-实际显示与系统界面组件版本有关。未在 HyperOS 真机上验证本版的 LSPosed 注入和交互效果。
+归档验证记录：2,204 项单元测试、64 项发布工具测试和 12 项 Android 16 模拟器硬件渲染测试通过。HyperOS 真机上的 LSPosed 注入、5G 切换和原生模糊效果仍待验证。
 
-[0.5.55 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.55)
+[0.5.57 更新、签名与验证范围](https://github.com/yudigaga/FusionStatusBar/releases/tag/v0.5.57)
 
 ## 功能
 
@@ -57,7 +57,7 @@ FusionStatusBar 是面向 MIUI/HyperOS 的 LibXposed 模块，提供融合图标
 
 ## 文档与反馈
 
-- [0.5.47 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
+- [0.5.55 及更早版本的历史更新](HISTORY.md)：保留对应版本的下载地址、签名和验证范围。
 - [主仓文档导航](https://github.com/yudigaga/FusionStatusBar/blob/main/docs/README.md)：功能说明、构建方法和开发记录。
 - [问题反馈](https://github.com/yudigaga/FusionStatusBar/issues)：请提供模块版本、ROM、宿主版本、作用域、复现步骤及脱敏日志。
 
